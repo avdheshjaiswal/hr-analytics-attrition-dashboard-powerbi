@@ -1,46 +1,39 @@
-# HR-Analytics-Dashboard-Using-Power-Bi
+HR Analytics Attrition Dashboard
 
-The HR Analytics Dashboard using PowerBI project primarily focuses on analyzing employee attrition within an organization. The objective is to identify patterns, trends, and potential factors contributing to employee turnover. By leveraging HR data and utilizing Power BI, the project aims to provide valuable insights to HR professionals, enabling them to make informed decisions and implement targeted strategies to reduce attrition rates.
+Project Overview
+Built an interactive HR analytics dashboard to analyze employee attrition, workforce demographics, and job satisfaction trends. The project enables HR teams to identify retention risks and make data-driven decisions.
 
-# Tools Used 
-•	Power Bi
+Tools Used
 
-•	Power Query 
+Power BI
 
-•	Dax
+SQL
 
-# Cleaning the Data
+Excel
 
-•	Open Excel and connect to your employee data.
+Key Business Questions Solved
 
-•	Use Power Query to clean and transform the data.
+Which age group has the highest attrition?
 
-•	Create a copy template for one sheet in Power Query transformations and apply the same transformations to all sheets.
+Which departments experience maximum turnover?
 
-•	Apply all necessary cleaning steps, such as removing duplicates, renaming columns, and changing data types.
+Does education field influence employee exits?
 
-•	Create a parameter to select the desired data based on a specific condition.
+What factors correlate with job dissatisfaction?
 
-•	Encapsulate all steps into a function to be reused for future sheets and data.
+Major Insights
 
-•	Load and Apply the cleaned data into Power BI.
+Highest attrition observed in the 26–35 age group
 
+Significant exits from Life Sciences background
 
-# Power Bi Dashboard Visualization
+Mid-level experience employees showed higher churn risk
 
-•	Design the dashboard layout
+Identified patterns supporting targeted retention strategies
 
-•	Create a measure table to aggregate and display the data using Dax functions
-
-•	Use Visulizations for charts and filters for filter dashboard
-
-•	Now, Add Title HR Dashboard
-
-•	Add Month column as Slicer and add some informative KPI.
-
-•	Add Bar chart, Column chart, Cards, Matrix chart, Donut chart etc.
-
-
-# Conclusion
-Analyzed employee data to identify trends and insights using Power Query and DAX in Power BI. Created an interactive dashboard to track employee turnover and reasons for attrition.
-
+Skills Demonstrated
+✔ Data Cleaning
+✔ Data Modeling
+✔ DAX
+✔ Dashboard Design
+✔ Business Analysis
